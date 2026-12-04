@@ -56,7 +56,7 @@ This candy is the exclusive home for `gh`, `git`, and `git-lfs` — no other can
 
 - `charly.yml` — the `gh:` candy entity: the package/distro arms, the
   post-install `run:` step, and the `check:` steps.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
